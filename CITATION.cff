@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "agentic-ai-review-testbed"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/shokhan-ali/agentic-ai-review-testbed"
+authors:
+  - family-names: Omer
+    given-names: Shokhan Ali
+    affiliation: "Dukan Technical Institute, Sulaimani Polytechnic University"
+preferred-citation:
+  type: article
+  title: "The Rise of Agentic Artificial Intelligence: A Critical Review of Autonomous AI Systems, Capabilities, Limitations, and Future Directions"
+  authors:
+    - family-names: Omer
+      given-names: Shokhan Ali
+  year: 2026
