@@ -1,0 +1,2 @@
+agents,constant_hazard_rejected_p<0.05,kappa_min,kappa_median,kappa_max,constant_hazard_best_by_aic,spearman_kappa_vs_release,spearman_p
+20,19,0.482,0.631,0.822,0,0.604,0.0048

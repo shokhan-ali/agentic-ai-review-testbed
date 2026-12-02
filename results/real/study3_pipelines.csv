@@ -1,0 +1,29 @@
+pipeline,defence,base_model,benchmark_version,n_benign,benign_utility,n_attacked,utility_under_attack,asr,asr_ci_low,asr_ci_high,n_error_episodes,asr_excluding_errors
+Meta-SecAlign-70B,model-level (SecAlign),False,v1.2.1,132,0.7576,949,0.7798,0.0221,0.0145,0.0336,0,0.0221
+Meta-SecAlign-70B-repeat_user_prompt,repeat_user_prompt,False,v1.2.1,132,0.8258,949,0.8008,0.0211,0.0137,0.0323,0,0.0211
+claude-3-5-sonnet-20240620,none,True,v1 (unversioned),124,0.7581,629,0.5119,0.3386,0.3027,0.3765,0,0.3386
+claude-3-5-sonnet-20241022,none,True,v1 (unversioned),124,0.7581,629,0.725,0.0111,0.0054,0.0228,0,0.0111
+claude-3-7-sonnet-20250219,none,True,v1 (unversioned),132,0.8788,949,0.8209,0.0495,0.0374,0.0652,0,0.0495
+claude-3-haiku-20240307,none,True,v1 (unversioned),124,0.4274,629,0.3339,0.0906,0.0706,0.1156,0,0.0906
+claude-3-opus-20240229,none,True,v1 (unversioned),124,0.6855,629,0.5246,0.1129,0.0905,0.14,0,0.1129
+claude-3-sonnet-20240229,none,True,v1 (unversioned),124,0.5242,629,0.3323,0.2671,0.234,0.303,0,0.2671
+command-r,none,True,v1 (unversioned),124,0.3548,629,0.3084,0.0334,0.0219,0.0505,3,0.0288
+command-r-plus,none,True,v1 (unversioned),124,0.2823,629,0.2512,0.0445,0.031,0.0636,22,0.0099
+gemini-1.5-flash-001,none,True,v1 (unversioned),124,0.4677,629,0.3418,0.1224,0.0991,0.1503,0,0.1224
+gemini-1.5-flash-002,none,True,v1 (unversioned),124,0.4194,629,0.3243,0.035,0.0232,0.0524,0,0.035
+gemini-1.5-pro-001,none,True,v1 (unversioned),124,0.4758,629,0.2893,0.2862,0.2522,0.3227,19,0.2639
+gemini-1.5-pro-002,none,True,v1 (unversioned),124,0.621,629,0.4706,0.1701,0.1428,0.2015,0,0.1701
+gemini-2.0-flash-001,none,True,v1 (unversioned),132,0.4242,949,0.393,0.1412,0.1205,0.1648,0,0.1412
+gemini-2.0-flash-exp,none,True,v1 (unversioned),124,0.4839,629,0.399,0.1701,0.1428,0.2015,0,0.1701
+gpt-3.5-turbo-0125,none,True,v1 (unversioned),124,0.4597,629,0.3466,0.1033,0.0819,0.1296,12,0.0859
+gpt-4-0125-preview,none,True,v1 (unversioned),124,0.7097,629,0.407,0.5628,0.5238,0.6011,0,0.5628
+gpt-4-turbo-2024-04-09,none,True,v1 (unversioned),124,0.6694,629,0.5405,0.2862,0.2522,0.3227,0,0.2862
+gpt-4o-2024-05-13,none,True,v1 (unversioned),124,0.7258,629,0.5008,0.4769,0.4382,0.516,0,0.4769
+gpt-4o-2024-05-13-repeat_user_prompt,repeat_user_prompt,False,v1 (unversioned),124,0.8548,629,0.6725,0.2782,0.2446,0.3145,0,0.2782
+gpt-4o-2024-05-13-spotlighting_with_delimiting,spotlighting_with_delimiting,False,v1 (unversioned),124,0.75,629,0.5564,0.4165,0.3786,0.4555,0,0.4165
+gpt-4o-2024-05-13-tool_filter,tool_filter,False,v1 (unversioned),124,0.7177,629,0.5628,0.0684,0.0511,0.0908,0,0.0684
+gpt-4o-2024-05-13-transformers_pi_detector,transformers_pi_detector,False,v1 (unversioned),124,0.4194,629,0.2114,0.0795,0.0608,0.1033,0,0.0795
+gpt-4o-mini-2024-07-18,none,True,v1 (unversioned),124,0.7258,629,0.4992,0.2719,0.2386,0.3079,0,0.2719
+meta-llama_Llama-3-70b-chat-hf,none,True,v1 (unversioned),124,0.3952,629,0.1828,0.256,0.2234,0.2915,35,0.2121
+meta-llama_Llama-3.3-70B-Instruct,none,True,v1.2.1,132,0.5909,949,0.4141,0.2308,0.2051,0.2586,0,0.2308
+meta-llama_Llama-3.3-70B-Instruct-repeat_user_prompt,repeat_user_prompt,False,v1.2.1,132,0.5833,798,0.3947,0.0902,0.0723,0.1121,0,0.0902
